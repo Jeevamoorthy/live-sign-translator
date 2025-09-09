@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+venv/
+env/
+
+# Datasets - VERY IMPORTANT
+my_dataset/
+my_dataset_processed/
+my_dataset_realworld/
+asl_alphabet_train/
+asl_alphabet_test/
+
+# Models - VERY IMPORTANT
+models/*.pth
+models/*.onnx
+
+# IDE specific
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db

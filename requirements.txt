@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+opencv-python
+numpy
+onnxruntime   # optional; if not installed, script falls back to torch
+torch         # optional fallback
+torchvision   # optional fallback
+symspellpy    # optional for autocorrect
+Pillow
